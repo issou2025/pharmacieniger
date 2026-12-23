@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 12:58",
+  "updated_at": "2026-12-23 22:29",
   "source": "Données publiques (pharmaniger.com & 2424pharmaniger.com)",
   "warning": "Appelez toujours la pharmacie avant de vous déplacer. Les horaires et tours de garde peuvent changer.",
   "pharmacies": [
@@ -49,6 +49,24 @@
       "source": "Liste Officielle"
     },
     {
+      "name": "Pharmacie Carrefour",
+      "city": "Niamey",
+      "status": "Garde",
+      "address": "Niamey, Niger",
+      "phone": "20 73 47 90",
+      "hours": "24h/24",
+      "source": "2424pharmaniger.com"
+    },
+    {
+      "name": "Pharmacie Centre A",
+      "city": "Niamey",
+      "status": "Garde",
+      "address": "Niamey, Niger",
+      "phone": "80 06 61 58",
+      "hours": "24h/24",
+      "source": "2424pharmaniger.com"
+    },
+    {
       "name": "Pharmacie Collège Mariama",
       "city": "Niamey",
       "status": "Garde",
@@ -67,6 +85,15 @@
       "source": "Liste Officielle"
     },
     {
+      "name": "Pharmacie De Garde",
+      "city": "Niamey",
+      "status": "Garde",
+      "address": "Niamey, Niger",
+      "phone": "27 88 15 54",
+      "hours": "24h/24",
+      "source": "2424pharmaniger.com"
+    },
+    {
       "name": "Pharmacie Dine",
       "city": "Niamey",
       "status": "Garde",
@@ -74,6 +101,15 @@
       "phone": "91 95 50 24",
       "hours": "24h/24",
       "source": "Liste Officielle"
+    },
+    {
+      "name": "Pharmacie Escadrille Niamey Garde",
+      "city": "Niamey",
+      "status": "Garde",
+      "address": "Niamey, Niger",
+      "phone": "92 80 76 23",
+      "hours": "24h/24",
+      "source": "2424pharmaniger.com"
     },
     {
       "name": "Pharmacie Goudel",
@@ -85,6 +121,15 @@
       "source": "Liste Officielle"
     },
     {
+      "name": "Pharmacie Kalley",
+      "city": "Niamey",
+      "status": "Garde",
+      "address": "Niamey, Niger",
+      "phone": "96 24 25 04",
+      "hours": "24h/24",
+      "source": "2424pharmaniger.com"
+    },
+    {
       "name": "Pharmacie Kirkissoye",
       "city": "Niamey",
       "status": "Garde",
@@ -92,6 +137,33 @@
       "phone": "88 03 16 27",
       "hours": "24h/24",
       "source": "Liste Officielle"
+    },
+    {
+      "name": "Pharmacie Niamey",
+      "city": "Niamey",
+      "status": "Garde",
+      "address": "Niamey, Niger",
+      "phone": "91 24 97 98",
+      "hours": "24h/24",
+      "source": "2424pharmaniger.com"
+    },
+    {
+      "name": "Pharmacie Ouverte Pr",
+      "city": "Niamey",
+      "status": "Garde",
+      "address": "Niamey, Niger",
+      "phone": "28 35 18 18",
+      "hours": "24h/24",
+      "source": "2424pharmaniger.com"
+    },
+    {
+      "name": "Pharmacie Pharmacie Ceg",
+      "city": "Niamey",
+      "status": "Garde",
+      "address": "Niamey, Niger",
+      "phone": "25 80 68 68",
+      "hours": "24h/24",
+      "source": "2424pharmaniger.com"
     },
     {
       "name": "Pharmacie Rawda",
